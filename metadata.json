@@ -1,0 +1,55 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "898d3968-1cdf-11ef-85f5-7bd7adeb242c",
+  "appTemplate": {
+    "appMaxWidth": "1600px",
+    "experimentalFeatures": {
+      "object": {
+        "sourceControlTemplateDehydration": false
+      }
+    },
+    "pageCodeFolders": {
+      "object": {
+        "tabbedContainer1": {
+          "array": []
+        },
+        "tabbedContainer": {
+          "array": []
+        },
+        "site_tabs": {
+          "array": []
+        },
+        "show_post_to_sage": {
+          "array": []
+        },
+        "modalXML": {
+          "array": []
+        },
+        "sage_xml": {
+          "array": []
+        },
+        "sage_post_product_debug": {
+          "array": []
+        },
+        "steps": {
+          "array": []
+        }
+      }
+    },
+    "notificationsSettings": {
+      "object": {
+        "globalQueryShowFailureToast": true,
+        "globalQueryShowSuccessToast": false,
+        "globalQueryToastDuration": 4.5
+      }
+    },
+    "isFetching": true,
+    "preloadedAppJSLinks": {
+      "array": [
+        "https://cdnjs.cloudflare.com/ajax/libs/fast-xml-parser/4.3.6/fxparser.min.js"
+      ]
+    },
+    "version": "3.334.0"
+  }
+}
